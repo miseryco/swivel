@@ -38,7 +38,13 @@ body {
 		linear-gradient(145deg, #f0edff 0%, #fbedf5 48%, #fff3e6 100%);
 	background-attachment: fixed;
 	background-size: cover;
-	font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	font-family:
+		ui-sans-serif,
+		system-ui,
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		sans-serif;
 	line-height: 1.5;
 }
 
@@ -204,8 +210,13 @@ p {
 }
 
 @keyframes webcam-bob {
-	0%, 100% { transform: translateY(-0.5rem); }
-	50% { transform: translateY(0.5rem); }
+	0%,
+	100% {
+		transform: translateY(-0.5rem);
+	}
+	50% {
+		transform: translateY(0.5rem);
+	}
 }
 
 @media (forced-colors: active) {
@@ -247,7 +258,9 @@ p {
 	border: 1px solid rgb(255 255 255 / 75%);
 	border-radius: 1.45rem;
 	background: rgb(255 255 255 / 48%);
-	box-shadow: inset 0 1px 0 rgb(255 255 255 / 72%), 0 0.9rem 2.5rem rgb(79 49 90 / 8%);
+	box-shadow:
+		inset 0 1px 0 rgb(255 255 255 / 72%),
+		0 0.9rem 2.5rem rgb(79 49 90 / 8%);
 	-webkit-backdrop-filter: blur(0.9rem);
 	backdrop-filter: blur(0.9rem);
 }
@@ -472,6 +485,10 @@ p {
 .topic-links {
 	gap: 0 1.5rem;
 	margin-top: 0.75rem;
+}
+
+.topic-links a {
+	color: inherit;
 }
 
 .document-content {
