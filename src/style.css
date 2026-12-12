@@ -170,7 +170,7 @@ p {
 }
 
 .hero h1 {
-	align-self: stretch;
+	max-width: 12.5em;
 	padding: 0.25em 0 0.72em;
 	color: #b80f84;
 	background: linear-gradient(120deg, #b80f84 4%, #ba086e 29%, #e21f79 55%, #c51892 77%, #ad2c69 96%);
